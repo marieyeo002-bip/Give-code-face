@@ -12,3 +12,5 @@ What it changed : Created the web interface for my Python quiz game
 
 2. Bolt.new
 Prompt : Build a simple, interactive, mobile-friendly web quiz called "CS111 Quiz game", following the five questions and scoring rules
+
+What it changed : the prompt was unsuccessful, so no fronted was created with Bolt.new
