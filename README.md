@@ -24,3 +24,13 @@ Test    |    Answers       |   Python score |    Lovable score
 
 REFLECTION
 I recognised the questions, answer conditions and scoring system from my Python program in the web app. The AI changed the presentation by adding a visual interface and interactive buttons. The tests gave the same scores in both versions. The app could be used by students to practise CS111 topics.Before sharing it more widely, I would improve the questions, and more topics and test it with different users.
+
+##Screenshots
+###Quiz home page
+!(Quiz home) (screenshots/quiz-home.png)
+
+###Quiz question
+!(Quiz question) (scrennshots/quiz-question.png)
+
+###Final Score
+!(Final score) (screenshots/quiz-result.png)
